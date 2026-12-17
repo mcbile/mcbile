@@ -99,7 +99,7 @@ Our focus is on solving real business and operational problems through clean arc
 ### AI & ML Stack
 
 ![Claude](https://img.shields.io/badge/Claude-AI_API-345678?logo=claude&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
-![Cursor](https://img.shields.io/badge/Cursor-IDE-345678?logo=cursor&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Grok Build](https://img.shields.io/badge/Grok_Build-IDE-345678?logo=cursor&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-345678?logo=ollama&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Gemma](https://img.shields.io/badge/Gemma_4-Chat--Assistant-345678?logo=deepmind&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Qwen](https://img.shields.io/badge/Qwen_2.5-Tool_Calling-345678?logo=qwen&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
@@ -111,6 +111,7 @@ Our focus is on solving real business and operational problems through clean arc
 
 ![Xcode](https://img.shields.io/badge/Xcode-27.x-456789?logo=xcode&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Tauri](https://img.shields.io/badge/Tauri-Application-456789?logo=tauri&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Capacitor](https://img.shields.io/badge/Capacitor-9.2_+-456789?logo=capacitor&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Swift](https://img.shields.io/badge/Swift-6.4_+-456789?logo=swift&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Rust](https://img.shields.io/badge/Rust-1.70_+-456789?logo=rust&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 
