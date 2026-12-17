@@ -84,6 +84,11 @@ Our focus is on solving real business and operational problems through clean arc
 ![Tailwind](https://img.shields.io/badge/TailwindCSS-4.x-123456?logo=tailwindcss&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![HTML5](https://img.shields.io/badge/HTML5-Latest-123456?logo=html5&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Three.js](https://img.shields.io/badge/Three.js-3D--Graphics-123456?logo=three.js&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-3D--Rendering-123456?logo=react&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Drei](https://img.shields.io/badge/Drei-3D--Helpers-123456?style=for-the-badge&labelColor=2F2F2F)
+![Postprocessing](https://img.shields.io/badge/Postprocessing-3D--Effects-123456?style=for-the-badge&labelColor=2F2F2F)
+![Zustand](https://img.shields.io/badge/Zustand-State--Management-123456?logo=react&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-Browser_Audio-123456?style=for-the-badge&labelColor=2F2F2F)
 ![CSS3](https://img.shields.io/badge/CSS3-Latest-123456?logo=css&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 
 ### Backend & Data
