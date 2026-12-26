@@ -8,7 +8,6 @@
 
 ![Total Contributions](https://img.shields.io/badge/Total%20Contributions-1%2C801-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
 ![Total Stars](https://img.shields.io/badge/Stars-12-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
-![Active Projects](https://img.shields.io/badge/Active%20Projects-6-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
 
 </div>
 
