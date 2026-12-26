@@ -105,7 +105,7 @@ Our focus is on solving real business and operational problems through clean arc
 ### AI & ML Stack
 
 ![Claude](https://img.shields.io/badge/Claude-AI_API-345678?logo=claude&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
-![Grok Build](https://img.shields.io/badge/Grok_Build-IDE-345678?style=for-the-badge&labelColor=2F2F2F)
+![Grok Build](https://img.shields.io/badge/Grok_Build-IDE-345678?logo=cursor&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-345678?logo=ollama&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Gemma](https://img.shields.io/badge/Gemma_4-Chat--Assistant-345678?logo=deepmind&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Qwen](https://img.shields.io/badge/Qwen_2.5-Tool_Calling-345678?logo=qwen&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
