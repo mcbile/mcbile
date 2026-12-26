@@ -25,7 +25,9 @@ jobs:
       - name: Update badges in README
         env:
           GH_TOKEN: ${{ github.token }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
           LOGIN: ${{ github.repository_owner }}
+          ORGS: McBile-AI-Engine
         run: bash .github/scripts/update-stats.sh
 
       - name: Commit changes
