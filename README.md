@@ -8,7 +8,7 @@
 
 ![Total Contributions](https://img.shields.io/badge/Total%20Contributions-1%2C801-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
 ![Total Stars](https://img.shields.io/badge/Stars-12-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
-![Active Projects](https://img.shields.io/badge/Active%20Projects-7-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
+![Active Projects](https://img.shields.io/badge/Active%20Projects-6-f43f5d?style=for-the-badge&labelColor=2F2F2F&logo=github&logoColor=f43f5d)
 
 </div>
 
@@ -105,7 +105,7 @@ Our focus is on solving real business and operational problems through clean arc
 ### AI & ML Stack
 
 ![Claude](https://img.shields.io/badge/Claude-AI_API-345678?logo=claude&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
-![Grok Build](https://img.shields.io/badge/Grok_Build-IDE-345678?logo=cursor&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Grok Build](https://img.shields.io/badge/Grok_Build-IDE-345678?style=for-the-badge&labelColor=2F2F2F)
 ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-345678?logo=ollama&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Gemma](https://img.shields.io/badge/Gemma_4-Chat--Assistant-345678?logo=deepmind&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Qwen](https://img.shields.io/badge/Qwen_2.5-Tool_Calling-345678?logo=qwen&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
@@ -153,7 +153,7 @@ Our focus is on solving real business and operational problems through clean arc
 | **[Producsy](https://producsy.com)** | Performance monitoring & competitive intelligence platform for iGaming operators | TypeScript, Go, PostgreSQL, Docker |
 | **[Swotsy](https://mcbile.app/swotsy)** | Strategic analysis and planning tool for evaluating strengths, weaknesses, opportunities, and risks for iGaming operators | Python, FastAPI, Pandas, AI tooling |
 | **[Filesy](https://filesy.top)** | Local semantic file search for macOS with AI indexing, retrieval, and knowledge access | Svelte, Tauri, Python, Ollama, Qdrant |
-| **[Visionary](https://www.mcbile.app/playbook-aic)** | AI knowledge library and orchestration layer for prompts, workflows, and structured decision support | Python, Shell, AI tooling |
+| **[Visionary](https://mcbile.app/playbook-aic)** | AI knowledge library and orchestration layer for prompts, workflows, and structured decision support | Python, Shell, AI tooling |
 | **[Cheese Runner](https://cheese.promo)** | 3D browser game experience with interactive gameplay, world logic, and arcade mechanics | React, TypeScript, Vite, Three.js |
 
 </div>
