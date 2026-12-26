@@ -1,7 +1,11 @@
 <div align="center">
 
 <a href="https://mcbile.app" target="_blank">
-  <img src="./mcbile-logo-d.svg" alt="MCBILE • AI-powered apps" width="300">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./mcbile-logo-d.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./mcbile-logo-l.svg">
+    <img src="./mcbile-logo-d.svg" alt="MCBILE • AI-powered apps" width="300">
+  </picture>
 </a>
 <br>
 <br>
