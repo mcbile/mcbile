@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Writes the owner's contribution count (last year) and the total stars of all
 # their repositories, including those of the organization, into the README badges.
-# Private repositories are counted only when STATS_TOKEN is set.
+# Private repositories of the owner are counted only when STATS_TOKEN is set.
+# The organization is always read with the built-in token: a fine-grained token
+# covers one owner, and the organization may reject it.
 set -euo pipefail
 
 contributions=$(gh api graphql -f login="$LOGIN" -f query='query($login: String!) {
@@ -10,15 +12,13 @@ contributions=$(gh api graphql -f login="$LOGIN" -f query='query($login: String!
   }
 }' | jq -er '.data.user.contributionsCollection.contributionCalendar.totalContributions')
 
-if [ -n "${STATS_TOKEN:-}" ]; then
-  export GH_TOKEN="$STATS_TOKEN"
-else
+if [ -z "${STATS_TOKEN:-}" ]; then
   echo "::notice::STATS_TOKEN is not set, counting stars of public repositories only"
 fi
 
-# count_stars <login>: prints "<repositories> <stars>"
+# count_stars <login> <token>: prints "<repositories> <stars>"
 count_stars() {
-  gh api graphql --paginate --slurp -f login="$1" -f query='query($login: String!, $endCursor: String) {
+  GH_TOKEN="$2" gh api graphql --paginate --slurp -f login="$1" -f query='query($login: String!, $endCursor: String) {
     repositoryOwner(login: $login) {
       repositories(first: 100, after: $endCursor, ownerAffiliations: OWNER) {
         nodes { stargazerCount }
@@ -30,7 +30,9 @@ count_stars() {
 
 stars=0
 for owner in "$LOGIN" $ORGS; do
-  counts=$(count_stars "$owner")
+  token="$GH_TOKEN"
+  if [ "$owner" = "$LOGIN" ]; then token="${STATS_TOKEN:-$GH_TOKEN}"; fi
+  counts=$(count_stars "$owner" "$token")
   read -r repos owner_stars <<<"$counts"
   echo "$owner: $repos repositories, $owner_stars stars"
   stars=$((stars + owner_stars))
