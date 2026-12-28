@@ -158,7 +158,8 @@ Our focus is on solving real business and operational problems through clean arc
 ![Docker](https://img.shields.io/badge/Docker-Containers_%26_Compose-1F1F1F?logo=docker&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Vercel](https://img.shields.io/badge/Vercel-Hosting-1F1F1F?logo=vercel&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Render](https://img.shields.io/badge/Render-Cloud_Hosting-1F1F1F?logo=render&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
-![Cloud_VPS](https://img.shields.io/badge/Cloud_VPS-Infrastructure-1F1F1F?logo=googlecloud&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-Google_APIs-1F1F1F?logo=googlecloud&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![Cloud_VPS](https://img.shields.io/badge/Cloud_VPS-Infrastructure-1F1F1F?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTMgM2gxOHY4SDN6TTMgMTNoMTh2OEgzek03IDdoLjAxTTcgMTdoLjAxTTEyIDdoNU0xMiAxN2g1Ii8%2BPC9zdmc%2B&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Cron](https://img.shields.io/badge/Cron-Scheduled_Jobs-1F1F1F?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxOCIgdmlld0JveD0iMCAwIDI0MCAyNDAiPjxwYXRoIGQ9Ik0yMDUgMTIwYTg1IDg1IDAgMCAxLTE2MyAzM2MtMTYtMzgtMy04MSAzMS0xMDMgMzMtMjMgNzgtMTkgMTA3IDEwIi8%2BPHBhdGggZD0ibTE3NyAyNyAyIDIzLTkgOS0yMy0ybS0yNyAxOHYzOWw1IDggMjUgMTMiLz48L3N2Zz4%3D&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 
 ---
