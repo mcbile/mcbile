@@ -140,7 +140,7 @@ Our focus is on solving real business and operational problems through clean arc
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-Performance-2D333B?logo=lighthouse&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![ESLint](https://img.shields.io/badge/ESLint-JS_Linting-2D333B?logo=eslint&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Oxlint](https://img.shields.io/badge/Oxlint-Fast_JS_Linting-2D333B?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNmZmYiIHZpZXdCb3g9IjAgMCAyNDAgMjQwIj48cGF0aCBkPSJNMTU1IDM5cTEgMTEgMTEgMTJoNDRjNSAwIDggNiA0IDEwbC01NiA1NnEtMyAzLTMgOHYxOWMwIDggOCAxMyAxNSAxMGwxOS0xNGE2IDYgMCAwIDEgOSAwbDQwIDQxYTYgNiAwIDAgMSAwIDggMTczIDE3MyAwIDAgMS0xMTggNDZBMTczIDE3MyAwIDAgMSAyIDE4OWE2IDYgMCAwIDEgMC04bDQxLTQxYTYgNiAwIDAgMSA4IDBsMTkgMTRxMTQgMyAxNS0xMHYtMTlxMC01LTMtOEwyNiA2MWE2IDYgMCAwIDEgNC0xMGg0NHExMC0xIDExLTEyVjEwcTEtNSA2LTVoNThxNSAwIDYgNXoiLz48L3N2Zz4%3D&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
-![ruff](https://img.shields.io/badge/ruff-Python_Lint-2D333B?logo=python&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
+![ruff](https://img.shields.io/badge/ruff-Python_Lint-2D333B?logo=ruff&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Prettier](https://img.shields.io/badge/Prettier-Code_Formatting-2D333B?logo=prettier&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 ![Knip](https://img.shields.io/badge/Knip-Dependency_Audit-2D333B?logo=knip&logoColor=white&style=for-the-badge&labelColor=2F2F2F)
 
